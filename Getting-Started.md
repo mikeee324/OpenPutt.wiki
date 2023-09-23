@@ -6,4 +6,6 @@
 # Installation
 1. Add OpenPutt to VCC by visiting [this page](https://mikeee324.github.io/OpenPutt/)
 2. Click 'Add to VCC' and follow the instructions to add the repository
-3. You can then add OpenPutt to your project inside VCC
+3. You can then add OpenPutt to your project inside VCC  
+  
+More stuff coming later!
