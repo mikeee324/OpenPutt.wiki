@@ -111,3 +111,4 @@ You can press the play button at the top of the Unity window and give it a go.
   
 Walk up to the start pad, and hold B on your keyboard and a line should be drawn the nearest start position. Let go to place your ball there and then press E to swap to the desktop camera and use your mouse to aim and shoot the ball towards the hole. If all goes well the scoreboard should update itself with the scores etc.  
   
+If you have problems please open an issue and hopefully I can help you get it working :)
