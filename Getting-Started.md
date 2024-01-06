@@ -40,6 +40,22 @@ Find OpenPutt in the list of packages and then click on the add button. This sho
 When everything has finished installing you should have the 3 packages highlighted in the screenshot below. If so everything is ready to go!  
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/ca9267e0-ad45-4c67-976b-d8fbbb5c670c" height="400px"/>
 
-  
+# Open your project
 Once these have finished everything you need should be installed and you can now open your project.
+
+# Add OpenPutt to your scene
+Upon opening a brand new project the VRChat SDK should open up a default scene for you. You should probably click File -> Save As and save this scene into your assets folder so you can find it easier later.  
+  
+Adding OpenPutt to your scene is fairly simple now with the addition of the Setup Helper window. At the top of your Unity window there should be a menu called 'OpenPutt' go into there and click on 'Open Setup Helper' (Screenshot below)  
+<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/07addeda-b75f-4666-b12b-a98898e58a07" height="100px"/>
+<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/1edb5852-08b5-48ab-b468-84ad10986414" height="100px"/>  
+The Setup Helper is a tool I made to help detect issues with OpenPutt and make it a bit easier to fix them!  
+  
+Now the Setup Helper is open, you can just click 'Add OpenPutt to the scene' and it will start adding the OpenPutt prefab to the root of your scene.  
+  
+If you haven't used OpenPutt or TextMeshPro in this scene before, this window may appear:  
+<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/ffb17a26-1dfa-460d-84f1-444525cc2b80" height="200px"/> 
+Just click the 'Import TMP Essentials' to import the essentials needed to make TextMeshPro work in your scene. Once finished you can close this window.
+
+
 
