@@ -55,7 +55,8 @@ Now the Setup Helper is open, you can just click 'Add OpenPutt to the scene' and
   
 If you haven't used OpenPutt or TextMeshPro in this scene before, this window may appear:  
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/ffb17a26-1dfa-460d-84f1-444525cc2b80" height="200px"/>  
-Just click the 'Import TMP Essentials' to import the essentials needed to make TextMeshPro work in your scene. Once finished you can close this window.
+Just click the 'Import TMP Essentials' to import the essentials needed to make TextMeshPro work in your scene.  
+Once finished you can close this window.
 
 # Setting up your first course
 In OpenPutt I use the word 'Course' to define each level as each course can technically have more than one 'Hole'.  
