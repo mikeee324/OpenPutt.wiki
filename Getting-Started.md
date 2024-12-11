@@ -5,12 +5,7 @@ Please make sure that you have the [VRChat Creator Companion (VCC)](https://vcc.
 # Setting Up VRChat Creator Companion
 When you have both of those installed you will need to add a couple of library repositories to VCC, these repositories contain some libraries that OpenPutt relies upon to function. The web pages may look a little different but the process is basically the same for all.
 
-First you will need to add [CyanLasers Player Object Pool](https://github.com/CyanLaser/CyanPlayerObjectPool) repository to VCC - [Add to VCC](https://cyanlaser.github.io/CyanPlayerObjectPool/)  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/8bb791c0-60ee-4163-a1a0-055875f2b283" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/f4e76eab-d4ec-41b7-9c08-db25f99d31b9" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/d8b023a0-651b-44bc-a036-aadbb955413c"/>
-
-Second you will need to add Varneons VUdon Repository to VCC - [Add VUdon to VCC](https://vpm.varneon.com/)  
+First you will need to add Varneons VUdon Repository to VCC - [Add VUdon to VCC](https://vpm.varneon.com/)  
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/2f299885-4d2e-4718-8190-0ccc567a081f" height="200px"/>
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/6efb112f-07af-4b8a-b741-fa4b6153fb89" height="200px"/>
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/403476ab-1c6a-4c4d-889b-b4aac46a1b12"/>
@@ -20,8 +15,8 @@ Third you can now add the OpenPutt Repository to VCC - [Add To VCC](https://mike
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/556dc6f5-778f-44f1-ba59-1122e29f0f24" height="200px"/>
 <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/43683376-81e1-4957-b34f-2a0702da8595"/>
 
-When finished with all 3 you should see them listed inside Settings -> Packages -> Community Repositories  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/3c392c9f-a73f-4aa9-9bfd-417c63cf483a"/>
+When finished with both you should see them listed inside Settings -> Packages -> Community Repositories  
+<img src="https://github.com/user-attachments/assets/31a0244c-89d8-4909-a111-60b4375e6902"/>
 
 # VCC Project Setup
 You can skip this if you already have a VRChat World Project open!  
@@ -37,8 +32,8 @@ Now that you have a project and VCC set up correctly, you can add OpenPutt and i
 If you are not already on the Manage Project page in VCC, please open it. It should look like the screenshot below.  
 
 Find OpenPutt in the list of packages and then click on the add button. This should install the latest version of OpenPutt and its dependencies for you.  
-When everything has finished installing you should have the 3 packages highlighted in the screenshot below. If so everything is ready to go!  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/ca9267e0-ad45-4c67-976b-d8fbbb5c670c"/>
+When everything has finished installing you should have both of the packages highlighted in the screenshot below. If so everything is ready to go!  
+<img src="https://github.com/user-attachments/assets/4834e388-0e47-4094-92ee-94e9a09a6572"/>
 
 # Open your project
 Once these have finished everything you need should be installed and you can now open your project.
