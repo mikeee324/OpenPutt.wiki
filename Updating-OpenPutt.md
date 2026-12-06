@@ -12,4 +12,4 @@ The Setup Helper's **Check for Updates** button compares your version with the l
 # Things to know
 - Don't edit files inside `Packages/OpenPutt`. Updates overwrite them. To change a prefab, make a prefab variant in `Assets`. To add behaviour, use an [event listener](Events-and-Scripting).
 - Re-import the samples (**OpenPutt > Import Samples**) after updating if you want the latest widget prefabs. Imported samples don't update on their own.
-- OpenPutt is in beta, so settings are sometimes renamed or reworked between versions. Old values are carried over where possible. For example, **Floor Objects** became **Floor Colliders** and converts itself automatically. Check the release notes for anything that needs doing by hand.
+- Settings are sometimes renamed or reworked between versions. Old values are carried over where possible. For example, **Floor Objects** became **Floor Colliders** and converts itself automatically. Check the release notes for anything that needs doing by hand.

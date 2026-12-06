@@ -2,7 +2,7 @@
 
 OpenPutt is a mini golf prefab for VRChat worlds. It handles the golf clubs, balls, scoring, syncing and scoreboards so you can focus on building courses.
 
-It's still in beta, so things may change between versions. Check the [Releases page](https://github.com/mikeee324/OpenPutt/releases) for what's new.
+Check the [Releases page](https://github.com/mikeee324/OpenPutt/releases) for what's new in each version.
 
 ## Start here
 - [Getting Started](Getting-Started): install OpenPutt and get one playable course in your world
