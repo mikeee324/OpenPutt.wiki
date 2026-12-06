@@ -1,110 +1,128 @@
-# Info
-Welcome to the getting started guide for OpenPutt!  
-Please make sure that you have the [VRChat Creator Companion (VCC)](https://vcc.docs.vrchat.com/) installed as well as the latest recommended Unity version. VCC should walk you through installing the correct Unity version anyway.
+This guide takes you from an empty project to one playable course. It takes about 15 minutes.
 
-# Setting Up VRChat Creator Companion
-When you have both of those installed you will need to add a couple of library repositories to VCC, these repositories contain some libraries that OpenPutt relies upon to function. The web pages may look a little different but the process is basically the same for all.
+You'll need the [VRChat Creator Companion (VCC)](https://vcc.docs.vrchat.com/). It will install the right Unity version for you.
 
-First you will need to add Varneons VUdon Repository to VCC - [Add VUdon to VCC](https://vpm.varneon.com/)  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/2f299885-4d2e-4718-8190-0ccc567a081f" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/6efb112f-07af-4b8a-b741-fa4b6153fb89" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/403476ab-1c6a-4c4d-889b-b4aac46a1b12"/>
+> Want to see a finished setup first? Use **OpenPutt > Import Samples** after step 3. It adds a demo scene with several courses and a Widgets folder to `Assets/Samples/OpenPutt`.
 
-Third you can now add the OpenPutt Repository to VCC - [Add To VCC](https://mikeee324.github.io/OpenPutt/)  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/45f7c744-d75f-4a5b-931e-1d29e62222d0" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/556dc6f5-778f-44f1-ba59-1122e29f0f24" height="200px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/43683376-81e1-4957-b34f-2a0702da8595"/>
+# 1. Add the package repositories to VCC
+OpenPutt needs two community repositories. Add both, in this order:
 
-When finished with both you should see them listed inside Settings -> Packages -> Community Repositories  
+1. **VUdon** (Varneon's array helpers OpenPutt depends on): [Add VUdon to VCC](https://vpm.varneon.com/)
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/2f299885-4d2e-4718-8190-0ccc567a081f" height="200px"/>
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/6efb112f-07af-4b8a-b741-fa4b6153fb89" height="200px"/>
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/403476ab-1c6a-4c4d-889b-b4aac46a1b12"/>
+2. **OpenPutt**: [Add OpenPutt to VCC](https://mikeee324.github.io/OpenPutt/)
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/45f7c744-d75f-4a5b-931e-1d29e62222d0" height="200px"/>
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/556dc6f5-778f-44f1-ba59-1122e29f0f24" height="200px"/>
+   <img src="https://github.com/mikeee324/OpenPutt/assets/4761751/43683376-81e1-4957-b34f-2a0702da8595"/>
+
+Both should now be listed under **Settings > Packages > Community Repositories**.
 <img src="https://github.com/user-attachments/assets/31a0244c-89d8-4909-a111-60b4375e6902"/>
 
-# VCC Project Setup
-You can skip this if you already have a VRChat World Project open!  
-  
-Create a new project by clicking the 'Create New Project' button  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/84e84f1a-48cd-4cd1-b739-d479c0b98f0e"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/caa46cbd-23ca-44b3-b9af-6dd7dea3f95d"/>
+# 2. Create a world project
+Skip this if you already have a VRChat world project.
 
+Click **Create New Project**, pick **Unity 2022 World Project**, give it a name and click **Create Project**.
 
-# Adding OpenPutt to your project
-Now that you have a project and VCC set up correctly, you can add OpenPutt and its dependencies to your project.  
-  
-If you are not already on the Manage Project page in VCC, please open it. It should look like the screenshot below.  
+![VCC New Project page](images/vcc-new-project.png)
 
-Find OpenPutt in the list of packages and then click on the add button. This should install the latest version of OpenPutt and its dependencies for you.  
-When everything has finished installing you should have both of the packages highlighted in the screenshot below. If so everything is ready to go!  
-<img src="https://github.com/user-attachments/assets/4834e388-0e47-4094-92ee-94e9a09a6572"/>
+# 3. Add OpenPutt to the project
+On the project's **Manage Project** page, search for OpenPutt and click **+**.
 
-# Open your project
-Once these have finished everything you need should be installed and you can now open your project.
+![OpenPutt in the VCC package list](images/vcc-add-openputt.png)
 
-# Add OpenPutt to your scene
-Upon opening a brand new project the VRChat SDK should open up a default scene for you. You should probably click File -> Save As and save this scene into your assets folder so you can find it easier later.  
-  
-Adding OpenPutt to your scene is fairly simple now with the addition of the Setup Helper window. At the top of your Unity window there should be a menu called 'OpenPutt' go into there and click on 'Open Setup Helper' (Screenshot below)  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/07addeda-b75f-4666-b12b-a98898e58a07" height="100px"/>
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/1edb5852-08b5-48ab-b468-84ad10986414" height="100px"/>  
-The Setup Helper is a tool I made to help detect issues with OpenPutt and make it a bit easier to fix them!  
-  
-Now the Setup Helper is open, you can just click 'Add OpenPutt to the scene' and it will start adding the OpenPutt prefab to the root of your scene.  
-  
-If you haven't used OpenPutt or TextMeshPro in this scene before, this window may appear:  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/ffb17a26-1dfa-460d-84f1-444525cc2b80" height="200px"/>  
-Just click the 'Import TMP Essentials' to import the essentials needed to make TextMeshPro work in your scene.  
-Once finished you can close this window.
+VCC installs OpenPutt and VUdon - Array Extensions with it.
 
-# Setting up your first course
-In OpenPutt I use the word 'Course' to define each level as each course can technically have more than one 'Hole'.  
-_(As can be seen on the final hole of my test Junkyard Mini Golf world - it has 3 holes)_  
-  
-To add your first course we will use the course included with the demo scene data to make it simple.  
-This can be found inside `Packages/OpenPutt/Runtime/DemoScene`  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/5406847e-4a30-4a14-8eba-22c4f64e3344"/>  
-  
-Please drag the Hole1 object into your scene, make sure that it is not inside of the floor.  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/90b11e58-48bc-4b30-8211-d73efad9316e" height="200px"/>  
-There is also a 'CourseSurface' material in the same folder, you can drag this onto the floor of the course to give it a texture for now.  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/57212582-f313-412c-bda2-2c728ceb26fd"/>  
+![OpenPutt and VUdon installed](images/vcc-openputt-installed.png)
 
-Please disable the 'Cylinder' object!  
-(It was used to create the hole in the floor and was left there to help people see how I created them :))
+Then click **Open Project**. The first import of a new project takes a few minutes.
 
-Next we need to add colliders to the course so the ball can interact with it!
-The process is as follows: Select Mesh -> Add Component -> Mesh Collider  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/94d091ee-470f-453c-a6a9-6d47aaad54fc"/>  
+> If Unity asks about **Safe Mode** on this first open, click **Ignore**. The first compile can fail before every package has imported, and it fixes itself once the import finishes.
 
-To make it nicer for people in VR you should also swap the walls to be on the Walkthrough layer. This way the players don't collide or stand on the walls but the golf balls do.
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/c933a86e-e679-42c1-9960-fb730352593d"/>  
+# 4. Add OpenPutt to your scene
+Save the default scene somewhere in `Assets` (**File > Save As**) so it's easy to find later.
 
-We now need to set up physics materials on these 2 colliders so things work a bit nicer.  
-The Physics Materials can be found inside `Packages/OpenPutt/Runtime/PhysicMaterials`  
-You just have to drag the corresponding materials to they type of object that you're using them on. (FloorPhysics -> Floor mesh / Wall Physics -> Wall or obstacle mesh)  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/794885e5-a28b-4d9e-8387-30b874bab551"/>  
-  
-# Add a course to OpenPutt
-We now need to register this course with OpenPutt so it can keep track of scores etc  
-We can add a new course to OpenPutt from within the Setup Helper by clicking '+ Add New Course'  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/0c1b59f2-0a02-4e2e-bfaa-b2322d7cc3c7" width="300px"/>  
-This will add an OpenPuttCourse prefab and register it with OpenPutt. This prefab contains a start pad with 3 starting positions and a box collider for the hole.  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/859acdde-5f94-4513-b750-fd8af47c1233"/>  
-Place these into position like so:  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/78f3356c-c43b-4eec-a344-6083feacb6d3"/>  
-Now we need to register the floor mesh with the course by dragging 'Hole1Floor' into the list of 'Floor Objects' on the OpenPuttCourse object:  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/25af91e2-4d83-4297-b0dc-ee248b6db2d1"/>  
-This allows OpenPutt to tell whether a ball is still on its current course or not. If a golf ball is touching a mesh not in the list above for too long, it will be reset back to its last valid position.
+Open **OpenPutt > Open Setup Helper**.
 
-  
-# Rebuild Scoreboards
-Due to performance constraints, the scoreboards have to be setup and prepopulated before uploading your world. This will need to be done any time you change the number of courses in your scene. Failure to do so will result in the scoreboards crashing. Fortunately this is as easy as opening the Setup Helper and clicking 'Rebuild Scoreboards'  
-<img src="https://github.com/mikeee324/OpenPutt/assets/4761751/d22f954d-bcd2-4c02-b52a-a385b7574119"/> 
- 
-# Positioning scoreboards in the world
-OpenPutt uses a 'pool' of scoreboards that are moved around the world dynamically. You can define where the scoreboards should be displayed by clicking '+ Add New Scoreboard Position' in the Setup Helper window. This will display a blank window that you can use to visually position the scoreboard for that area. There are some settings on the ScoreboardPositioner script but you can just leave them at their defaults for now.
+![The OpenPutt menu](images/unity-openputt-menu.png)
 
-# Test your course!
-Hopefully.. if I've done a good job writing this you should now have a golf project that has 1 course to play on!  
-You can press the play button at the top of the Unity window and give it a go.  
-  
-Walk up to the start pad, and hold B on your keyboard and a line should be drawn the nearest start position. Let go to place your ball there and then press E to swap to the desktop camera and use your mouse to aim and shoot the ball towards the hole. If all goes well the scoreboard should update itself with the scores etc.  
-  
-If you have problems please open an issue and hopefully I can help you get it working :)
+Click **Add OpenPutt to the scene**.
+
+![Setup Helper before OpenPutt is added](images/setup-helper-empty.png)
+
+The Setup Helper now shows three tabs: **Home**, **Courses** and **Scoreboards**. Keep it open. The tabs show a warning icon when something needs fixing, and Home can check for updates and import the samples.
+
+![Setup Helper Home tab](images/setup-helper-home.png)
+
+If Unity asks you to import TextMeshPro, click **Import TMP Essentials**, then close that window.
+
+![TMP Importer](images/tmp-importer.png)
+
+# 5. Build your first course
+OpenPutt calls each level a **course**. A course usually has one hole, but it can have several (for example a final course with three holes worth different scores).
+
+We'll use the example course mesh that ships with OpenPutt, in `Packages/OpenPutt/Runtime/DemoScene`.
+
+1. Drag **Hole1** into your scene, above the ground rather than inside it.
+2. Disable the **Cylinder** child. It was only used to cut the hole and is left in as an example.
+3. Drag the **CourseSurface** material from the same folder onto **Hole1Floor**.
+4. Add a **Mesh Collider** to **Hole1Walls** and to **Hole1Floor** (**Add Component > Mesh Collider**).
+5. Put **Hole1Walls** on the **Walkthrough** layer so players don't bump into or stand on the walls. Balls still hit them. When Unity asks, change **this object only**, so the floor stays on Default.
+6. From `Packages/OpenPutt/Runtime/PhysicMaterials`, drag **FloorPhysics** into the floor's Mesh Collider **Material** slot, and **WallPhysics** into the walls'.
+
+The walls should end up like this:
+
+![Wall inspector](images/wall-inspector.png)
+
+And the floor like this:
+
+![Floor inspector](images/floor-inspector.png)
+
+> **Don't skip step 6.** The ball only treats a collider as a wall, and bounces off it properly, if it has WallPhysics on it. FloorPhysics sets how the ball rolls. See [Physics Materials and Layers](Physics-Materials-and-Layers).
+
+# 6. Register the course with OpenPutt
+In the Setup Helper's **Courses** tab, click **+ Add New Course**.
+
+![Courses tab with no courses](images/setup-helper-courses-empty.png)
+
+This adds an **OpenPuttCourse** under OpenPutt > Holes, with:
+- a start pad with three start positions
+- a box trigger for the hole
+
+Move the start pad to the start of Hole1, across the width of the course. Move the hole trigger into the cup, just below the floor surface.
+
+![Course with start pad and hole in place](images/course-placed.png)
+
+Then select the OpenPuttCourse and drag **Hole1Floor** into **Floor Colliders**. Set the **Par Score** while you're here.
+
+![Course Manager inspector](images/course-inspector.png)
+
+OpenPutt uses Floor Colliders to tell whether the ball is still on the course. A ball that stops anywhere else is sent back to its last valid position. Every course setting is explained in [Course Setup](Course-Setup).
+
+# 7. Rebuild the scoreboards
+Scoreboards are pre-built in the editor for performance. Whenever you add or remove a course, the **Scoreboards** tab shows a warning. Click **Rebuild Scoreboards**.
+
+![Scoreboards tab asking for a rebuild](images/setup-helper-scoreboards-rebuild.png)
+
+Once it's done, the warning is replaced by the number of course columns built:
+
+![Scoreboards tab after rebuilding](images/setup-helper-scoreboards-ok.png)
+
+To choose where scoreboards appear, click **+ Add New Scoreboard Position** and move it into place. With the move tool set to **Local**, the blue arrow shows which way the scoreboard faces. Point it towards where players will stand. More in [Scoreboards](Scoreboards).
+
+![A scoreboard position next to the course](images/scoreboard-position.png)
+
+# 8. Test it
+Press Play in Unity.
+
+1. Walk to the start pad and hold **B**. A line shows the nearest start position.
+2. Let go of B to place the ball there. This starts the course.
+3. Press **E** for the ball camera, aim with the mouse, then hold the left mouse button and drag down to set power. Release to hit.
+
+The full list is on [Controls](Controls).
+
+If the scoreboard updates when the ball drops in, you're done. If something isn't working, check [Troubleshooting](Troubleshooting) or [open an issue](https://github.com/mikeee324/OpenPutt/issues).
+
+## Next steps
+- Add obstacles from [Course Widgets](Course-Widgets)
+- Tweak world-wide rules in [Game Settings](Game-Settings)
