@@ -17,6 +17,7 @@ Check the [Releases page](https://github.com/mikeee324/OpenPutt/releases) for wh
 ## Your world
 - [Game Settings](Game-Settings): world-wide options on the OpenPutt object
 - [Scoreboards](Scoreboards): placing scoreboards and keeping them up to date
+- [Colour Themes](Colour-Themes): re-theme the scoreboards, HUD and menus
 - [Controls](Controls): how players use OpenPutt in VR, on desktop and with a gamepad
 - [Events and Scripting](Events-and-Scripting): run your own Udon code when players hit, start or finish
 

@@ -43,3 +43,6 @@ On the ScoreboardManager inside the OpenPutt prefab:
 
 # Course names on scoreboards
 Columns show the hole number by default. Set **Scoreboard Short Name** on a course to show a name instead. Keep it short, as columns are narrow.
+
+# Colours
+Scoreboard colours come from the palette. See [Colour Themes](Colour-Themes).
